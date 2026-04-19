@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Log In</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: rgb(60, 3, 7);
+    }
+
+    .container {
+      width: 400px;
+      height: 400px;
+      margin: 50px auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0PX 7PX 50PX rgb(111, 3, 3);
+    }
+
+    h2 {
+      text-align: center;
+      color: #21B573;
+    }
+
+    label {
+      padding: 5px;
+      
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    input {
+      width: 90%;
+      padding: 13px;
+      margin-top: 7px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+      background: #21B573;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #1a945c;
+    }
+   
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Log In </h2>
+  <form> 
+    <tr><td><label> Name</label>
+    <input type="text" placeholder="Enter your name" required></td></tr>
+
+    <tr><td></td><label>Email</label>
+    <input type="email" placeholder="Enter your email" required></td></tr>
+
+   <tr><td><label>Password</label>
+    <input type="password" placeholder="Enter password" required></td></tr>
+
+    <tr><td></td><label>Confirm Password</label>
+    <input type="password" placeholder="Confirm password" required></td></tr>
+
+    <button type="submit">Register</button>
+  
+  </form>
+</div>
+
+</body>
+</html>
